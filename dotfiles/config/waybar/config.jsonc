@@ -1,0 +1,31 @@
+[
+	{
+		"layer": "top",
+		"position": "top",
+		// "height": 40,
+		"include": "~/.config/waybar/modules/spectrum.jsonc",
+		"modules-left": [
+			// "hyprland/workspaces#pacman"
+			"hyprland/workspaces"
+		],
+		"modules-center": [
+			"custom/arch",
+			"clock",
+		],
+		"modules-right": [
+			// "custom/updates",
+			"tray",
+			"custom/three-dots-seperator",
+	        "custom/keepassxc",
+			"custom/trash",
+			"cpu",
+			"memory",
+			"disk",
+			"mpris",
+            "hyprland/language",
+			"pulseaudio",
+			// "group/sys-settings",
+			"custom/power-button"
+		],
+	}
+]
