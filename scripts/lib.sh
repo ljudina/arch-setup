@@ -40,3 +40,16 @@ enable_service_now() {
   log "Enable + start: $svc"
   sudo systemctl enable --now "$svc"
 }
+
+enable_service() {
+  local svc="$1"
+  log "Enable: $svc"
+  sudo systemctl enable "$svc"
+}
+
+start_service_timeout() {
+  local svc="$1"
+  local seconds="${2:-10}"
+  log "Start (timeout ${seconds}s): $svc"
+  sudo timeout "$seconds" systemctl start "$svc"
+}

@@ -4,11 +4,15 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$ROOT_DIR/scripts/lib.sh"
 
+# Network first (nm-applet depends on it)
+enable_service_now NetworkManager.service
+
 # Bluetooth
 enable_service_now bluetooth.service
 
-# Docker
-enable_service_now docker.service
+# Docker: enable only to avoid install hangs on some machines
+enable_service docker.service
+warn "Docker enabled. Start after reboot or manually: sudo systemctl start docker"
 
-# Network service
-sudo systemctl enable --now NetworkManager.service
+# Try to start docker but never hang the installer
+start_service_timeout docker.service 10 || warn "Docker start timed out, skipping"

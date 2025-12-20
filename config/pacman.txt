@@ -51,7 +51,9 @@ hyprpicker
 
 # File manager & system tray
 nautilus
+networkmanager
 network-manager-applet
+libappindicator-gtk3
 polkit-kde-agent
 
 # Hardware / media keys
