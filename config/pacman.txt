@@ -16,9 +16,10 @@ ghostty
 wl-clipboard
 keepassxc
 
-# Audio (PulseAudio)
-pulseaudio
-pulseaudio-alsa
+# Audio
+pipewire
+pipewire-pulse
+wireplumber
 pavucontrol
 
 # System / disks
