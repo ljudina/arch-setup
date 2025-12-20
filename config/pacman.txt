@@ -51,10 +51,9 @@ hyprpicker
 
 # File manager & system tray
 nautilus
-networkmanager
-network-manager-applet
-libappindicator-gtk3
-polkit-kde-agent
+
+# Wi-Fi (iwd only)
+iwd
 
 # Hardware / media keys
 brightnessctl
@@ -93,6 +92,5 @@ zsh-syntax-highlighting
 navi
 
 # Neovim tooling
-unzip
 tar
 wget

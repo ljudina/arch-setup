@@ -6,3 +6,4 @@ wf-recorder-gui
 postman-bin
 ledger-udev
 ledger-live-bin
+iwgtk

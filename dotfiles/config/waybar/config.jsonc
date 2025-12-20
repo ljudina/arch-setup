@@ -15,6 +15,13 @@
 		"modules-right": [
 			// "custom/updates",
 			"tray",
+            "network": {
+              "interface": "auto",
+              "format": "{ifname}: {ipaddr}",
+              "format-wifi": " {signalStrength}%",
+              "format-ethernet": " {ipaddr}",
+              "format-disconnected": "⚠ Disconnected"
+            },
 			"custom/three-dots-seperator",
 	        "custom/keepassxc",
 			"custom/trash",

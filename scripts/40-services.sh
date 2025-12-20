@@ -4,8 +4,8 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$ROOT_DIR/scripts/lib.sh"
 
-# Network first (nm-applet depends on it)
-enable_service_now NetworkManager.service
+# WiFi
+enable_service_now iwd.service
 
 # Bluetooth
 enable_service_now bluetooth.service
