@@ -95,3 +95,7 @@ navi
 # Neovim tooling
 tar
 wget
+
+# Media
+vlc 
+vlc-plugins-all
